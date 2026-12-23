@@ -1,2 +1,51 @@
-# kavreqo-gsm-api
-Official KAVREQO GSM API documentation, PHP client modules and integration examples.
+# KAVREQO GSM API
+
+Official developer resources for KAVREQO GSM Software.
+
+KAVREQO GSM is a self-hosted GSM service management platform.
+
+## Documentation
+
+- [KAVREQO Client API](docs/kavreqo-api.md)
+- [GSMTheme Integration](docs/kavreqo-api.md)
+- [Dhru Fusion Integration](docs/dhru-api.md)
+
+## PHP Modules
+
+- [KAVREQO GSM Client](php/KavreqoGsmClient.php)
+- [Dhru-compatible Client](php/KavreqoDhruClient.php)
+
+Requirements: PHP 8.1+ and cURL.
+
+## API Endpoints
+
+| Protocol | URL |
+|---|---|
+| KAVREQO | /api/kavreqo |
+| GSMTheme Base URL | /public |
+| GSMTheme Endpoint | /public/api/index.php |
+| Dhru Fusion | /api/dhru |
+
+Use the domain of your own GSM service provider.
+
+## Features
+
+- Account information
+- Service catalogues
+- IMEI orders
+- Supported Server and Remote orders
+- Bulk orders
+- Order tracking
+
+Available actions depend on the operator's configuration.
+
+## Security
+
+Use HTTPS and keep your API credentials confidential.
+Never automatically repeat an uncertain paid submission.
+
+## Contact
+
+support@kavreqo.online
+
+Copyright 2026 KAVREQO GSM.
