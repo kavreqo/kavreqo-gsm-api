@@ -28,6 +28,20 @@ Requirements: PHP 8.1+ and cURL.
 
 Use the domain of your own GSM service provider.
 
+## Quick Start
+
+```php
+require 'php/KavreqoGsmClient.php';
+
+$api = new KavreqoGsmClient(
+    getenv('KQ_API_USERNAME'),
+    getenv('KQ_API_KEY'),
+    getenv('KQ_API_URL')
+);
+
+print_r($api->accountInfo());
+```
+
 ## Features
 
 - Account information

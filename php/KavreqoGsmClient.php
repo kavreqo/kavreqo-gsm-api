@@ -2,15 +2,7 @@
 
 declare(strict_types=1);
 
-/*
- * KAVREQO GSM reusable PHP API client.
- *
- * Save privately as client.php.
- * Requires PHP 8.1+ with the cURL extension.
- * No request is executed automatically.
- *
- * Keep credentials in a protected server configuration.
- */
+
 
 final class KavreqoGsmClient
 {
@@ -303,26 +295,3 @@ final class KavreqoGsmClient
         );
     }
 }
-
-/*
- * READ-ONLY EXAMPLE (uncomment to use):
- *
- * $api = new KavreqoGsmClient(
- *     (string) getenv('KQ_API_USERNAME'),
- *     (string) getenv('KQ_API_KEY'),
- *     (string) getenv('KQ_API_URL')
- * );
- *
- * $account = $api->accountInfo();
- * $catalogue = $api->catalogue();
- * $order = $api->getOrder(1002);
- * $orders = $api->getBulkOrders([201 => 1001, 202 => 1002]);
- *
- * PAID METHODS:
- * placeImeiOrder()
- * placeServerOrder()
- * placeBulkOrder()
- *
- * Call paid methods only after checkout confirmation.
- * Do not automatically retry an uncertain paid submission.
- */

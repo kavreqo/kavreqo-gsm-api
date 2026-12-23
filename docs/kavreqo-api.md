@@ -1,5 +1,4 @@
-KAVREQO GSM CLIENT API
-======================
+# KAVREQO GSM Client API
 
 KAVREQO API URL:
 https://your-gsm-site.example/api/kavreqo
@@ -23,8 +22,7 @@ On another KAVREQO installation, use the API URLs displayed
 in that installation's API Access page.
 
 
-AUTHENTICATION
-==============
+## Authentication
 
 Method: POST
 Content-Type: application/x-www-form-urlencoded
@@ -45,8 +43,7 @@ Use HTTPS. Disabling API Access blocks requests using the key.
 Regenerating the key invalidates the previous key.
 
 
-SUPPORTED ACTIONS
-=================
+## Supported Actions
 
 accountinfo       Account information and wallet balance
 
@@ -70,8 +67,7 @@ Supplier protocol availability depends on the linked service.
 Unverified order submission protocols are rejected where applicable.
 
 
-CATALOGUE
-=========
+## Catalogue
 
 Catalogue responses contain SUCCESS[0].LIST.
 
@@ -87,8 +83,7 @@ Service availability and prices can change before checkout.
 The server validates and calculates the actual order amount.
 
 
-SINGLE ORDER PARAMETERS
-=======================
+## Single Order Parameters
 
 For XML requests, send the following as the parameters field:
 
@@ -124,8 +119,7 @@ Do not send both aliases for the same field.
 Use the service's actual identifier format and custom field names.
 
 
-REQUEST REFERENCES
-==================
+## Request References
 
 Single orders optionally accept a top-level requestid or HTTP
 Idempotency-Key header.
@@ -144,8 +138,7 @@ Do not automatically retry an unreferenced paid order after a network
 failure. If the outcome is uncertain, check the existing order first.
 
 
-BULK ORDER PARAMETERS
-=====================
+## Bulk Order Parameters
 
 For placebulkorder, Base64-encode a JSON object keyed by your own
 positive numeric order references.
@@ -187,8 +180,7 @@ Reuse the same external reference for a retry of an accepted order.
 Use a new reference for a genuinely new order.
 
 
-ORDER CONSULTATION
-==================
+## Order Consultation
 
 For getimeiorder, getserverorder, getremoteorder or getfileorder:
 
@@ -222,8 +214,7 @@ The CODE field contains the service result when the order is successful.
 Never execute or trust result content as application code.
 
 
-RESPONSES AND PAYMENTS
-======================
+## Responses And Payments
 
 JSON uses SUCCESS or ERROR envelopes.
 HTTP 200 alone does not indicate order success.
