@@ -100,6 +100,16 @@ final class KavreqoDhruClient
         return $this->call('accountinfo');
     }
 
+    /*
+     * Example: Service Catalogue (excerpt)
+     * {
+     *     "SERVICEID": "123",
+     *     "SERVICENAME": "Device Status Check",
+     *     "SERVICETYPE": "IMEI",
+     *     "TIME": "1-5 minutes",
+     *     "Requires.Custom": []
+     * }
+     */
     public function catalogue(string $type = 'imei'): array
     {
         $action = match ($type) {
@@ -258,6 +268,16 @@ final class KavreqoDhruClient
         );
     }
 
+    /*
+     * Example: Order Status
+     * {
+     *     "ID": "1002",
+     *     "REFERENCEID": "1002",
+     *     "STATUS": "4",
+     *     "MESSAGE": "Success",
+     *     "CODE": "Service completed"
+     * }
+     */
     public function getOrder(
         int $orderId,
         string $action = 'getimeiorder'
